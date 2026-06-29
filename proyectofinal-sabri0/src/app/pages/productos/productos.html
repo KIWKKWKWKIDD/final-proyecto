@@ -1,0 +1,39 @@
+
+
+<div class="container my-5">
+
+  <h1 class="text-center mb-5">
+    COLECCIÓN THV
+  </h1>
+
+  @if (productos.length > 0) {
+
+    <div class="row">
+
+      @for (p of productos; track p.id) {
+
+        <div class="col-md-4 mb-5">
+
+          <app-producto-card
+            [producto]="p">
+          </app-producto-card>
+
+        </div>
+
+      }
+
+    </div>
+
+  }
+
+  @else {
+
+    <div class="alert alert-secondary text-center">
+
+      No hay productos disponibles.
+
+    </div>
+
+  }
+
+</div>
